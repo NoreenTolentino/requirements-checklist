@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Requirements Checklist</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="mark" aria-hidden="true"></span>Requirements Checklist</a>
+    <div class="top-actions">
+      <button id="exportBtn" class="btn" type="button">Export</button>
+      <label class="btn">Import<input id="importInput" type="file" accept="application/json" hidden></label>
+      <button id="newBtn" class="btn primary" type="button">New application</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="page-head">
+        <h1>Your applications</h1>
+        <p>Track every document you need before the deadline.</p>
+      </div>
+      <div id="summary" class="stats"></div>
+      <div id="filters" class="chips"></div>
+      <div id="list" class="grid"></div>
+    </section>
+
+    <section id="detail" hidden></section>
+  </main>
+
+  <dialog id="dialog"></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="js/store.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
