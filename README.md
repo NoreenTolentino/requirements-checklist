@@ -2,7 +2,7 @@
 
 A checklist app for anything with a pile of documents and a deadline, like a passport, a scholarship, or enrollment. Built with HTML, CSS, and JavaScript.
 
-**Live preview:** 
+**Live Site:** 
 
 ## Features
 
@@ -19,16 +19,3 @@ A checklist app for anything with a pile of documents and a deadline, like a pas
 ## Run
 
 Open `index.html` in a browser.
-
-## Project structure
-
-```
-requirements-checklist/
-├── index.html
-├── README.md
-├── css/style.css
-└── js/
-    ├── app.js
-    ├── render.js
-    └── store.js
-```
