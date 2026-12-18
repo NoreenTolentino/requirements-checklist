@@ -2,7 +2,7 @@
 
 A checklist app for anything with a pile of documents and a deadline, like a passport, a scholarship, or enrollment. Built with HTML, CSS, and JavaScript.
 
-**Live Site:** 
+**Live Site:** https://noreentolentino.github.io/requirements-checklist/
 
 ## Features
 
